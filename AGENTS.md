@@ -29,6 +29,7 @@ NEVER implement: frontend, OAuth2/OIDC, email/invites/password reset, refresh-to
 - Never weaken security config (like `.anyRequest().permitAll()`) just to make a failing test pass.
 
 ## 5. How to Work With Me (Workflow)
+- On the first reply of every new conversation, begin with `[Rules OK: AGENTS.md + docs/SPEC.md §1–§14 loaded]` ONLY if both `AGENTS.md` and the full text of `docs/SPEC.md` (through Section 14) are present in your loaded rules context; if either is missing or truncated, begin with `[WARNING: missing/truncated rules: ...]` and read the missing file before doing any work.
 - Work on ONLY ONE ticket at a time. Never jump ahead to future tickets.
 - Keep edits small (max 2–5 files per step) so every diff can be reviewed in 3 minutes.
 - Before writing code for Auth, RLS, RBAC, or SSRF, show a 5-bullet plan first and wait for my approval.
