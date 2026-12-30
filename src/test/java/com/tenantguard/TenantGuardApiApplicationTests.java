@@ -1,4 +1,4 @@
-package com.tenantguard.tenant_guard_api;
+package com.tenantguard;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
