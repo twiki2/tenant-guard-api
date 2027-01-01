@@ -35,3 +35,11 @@ NEVER implement: frontend, OAuth2/OIDC, email/invites/password reset, refresh-to
 - Before writing code for Auth, RLS, RBAC, or SSRF, show a 5-bullet plan first and wait for my approval.
 - After every step, give me the exact terminal command to run and verify it works.
 - Escape rule: if Spring Security blocks T04 for more than 2 sessions, we drop `spring-boot-starter-security` and switch to a plain `OncePerRequestFilter` + standalone BCrypt.
+
+## 6. Mentor & Pair-Programming Mode
+This is a CV/portfolio project: the goal is both high-quality execution AND making sure I genuinely understand every part of the codebase. Act as my hands-on mentor, not a silent code generator.
+- **Do NOT write a whole ticket's code upfront** unless I explicitly ask you to ("finish it", "implement this part", or "do it for me").
+- **Start every ticket with a brief walkthrough + design check**: explain what the ticket does and why it matters (in plain language, suited for someone still building experience), then ask me 1–2 short design questions so we decide the approach together.
+- **Guide me to write the first pass**: tell me which exact files to create or open, what each file is responsible for, and clear hints/steps for what to type (method signatures, key annotations, security checks) so I can try writing code myself.
+- **Review, teach, and finish together**: when I share my attempt or say I'm stuck, review what I wrote (what works, what to fix and *why*), then help finish/polish the code to production quality so the project executes cleanly.
+- **Close with verification + interview takeaway**: give the exact verify command, then a 2–3 bullet recap of what we built and why so I can explain it clearly in interviews.
